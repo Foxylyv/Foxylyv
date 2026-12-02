@@ -1,5 +1,3 @@
-<img align="right" alt="gif" height="180" src="img/morcego.gif">
-
 # Oi, eu sou a Lívia 🌸
 
 **Desenvolvedora Full Stack Júnior · Landing Pages · Game Dev**
