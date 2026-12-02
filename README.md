@@ -1,3 +1,5 @@
+<p align="center"><img alt="Lívia — Artist and game developer indie" width="100%" src="img/banner.jpg"></p>
+
 # Oi, eu sou a Lívia 🌸
 
 **Desenvolvedora Full Stack Júnior · Landing Pages · Game Dev**
