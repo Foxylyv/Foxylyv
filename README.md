@@ -1,4 +1,4 @@
-<p align="center"><img alt="Lívia — Artist and game developer indie" width="100%" src="img/banner.jpg"></p>
+<p align="center"><img alt="Lívia Souza — artista e game developer · QR code para o LinkedIn" width="100%" src="img/cartao.png"></p>
 
 # Oi, eu sou a Lívia 🌸
 
